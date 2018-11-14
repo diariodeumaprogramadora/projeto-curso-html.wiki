@@ -1,7 +1,7 @@
 # Exercício 1
 
 ***
-Faça os exercícios abaixo, acrescentando o que for pedido no arquivo index.html do Projeto 1. Utilize as imagens que estão na pasta **__images_**
+Faça os exercícios abaixo, acrescentando o que for pedido no arquivo index.html do Projeto 1. Utilize as imagens que estão na pasta **__imagens_**
 ***
 
 1. Insira a tag que identifica que o site utiliza o HTML5;
